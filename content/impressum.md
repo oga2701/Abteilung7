@@ -9,9 +9,8 @@ sitemap:
 
 ## Angaben gemäß § 5 TMG
 
-Felix Reichert\
-Seestraße 13\
-75045 Wössingen
+Bigband Abteilung 7 e.V.
+Felix Reichert
 
 ## Kontakt
 
@@ -49,9 +48,9 @@ Stand: 9. März 2026
 
 ---
 
-Bigband Abteilung 7\
+Bigband Abteilung 7 e.V.\
 Felix Reichert\
-75045 Wössingen
+Durmersheim
 
 E-Mail-Adresse: info [at] bigband-abteilung7.de
 
