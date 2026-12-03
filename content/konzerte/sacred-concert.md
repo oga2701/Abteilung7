@@ -17,9 +17,9 @@ Stilistisch ist das Werk im Swing anzuordnen. Duke Ellington verknüpft seine ei
 
 Der **Jazzchor Ettlingen**, seit 2024 unter der Leitung von Elías Hostalrich Llopis, ist mit seinen 35 Sängerinnen und Sängern nicht aus Ettlingen wegzudenken. Vor 30 Jahren von Wolfgang Klockewitz gegründet, bewegt sich der Chor agil zwischen Jazz und anderen Musikstilen. Programme wie „Pop goes Jazz“ oder „Classic goes Jazz“, welches auch auf CD veröffentlicht wurde, zeigen die Bandbreite. Konzerte mit Bigband sind ein fester Bestandteil des Repertoires und der Swing wird seit Gründung gepflegt. Mit Duke Ellingtons Concert erschließt sich der Chor nun auch die Spielart der sakralen Swing-Musik.
 
-Die **Bigband Abteilung 7** unter Leitung von Stefan Kemper gründete sich vor gut 10 Jahren, um sehr moderne, zeitgenössische Bigband-Kompositionen aufzuführen. Mit Ellingtons Sacred Concert folgt die Band ihrem Wunsch, selten gespielte Stücke aufzuführen und ist damit ganz im traditionellen Bigband-Swing angekommen. Mit einer groovenden Rhythmus-gruppe und ihrer starken Bläser-Section ist die Abteilung 7 eine perfekte Unterstützung für dies herausragende Projekt.
+Die **Bigband Abteilung 7 aus der Region Karlsruhe** unter Leitung von Stefan Kemper gründete sich vor gut 10 Jahren, um sehr moderne, zeitgenössische Bigband-Kompositionen aufzuführen. Mit Ellingtons Sacred Concert folgt die Band ihrem Wunsch, selten gespielte Stücke aufzuführen und ist damit ganz im traditionellen Bigband-Swing angekommen. Mit einer groovenden Rhythmus-gruppe und ihrer starken Bläser-Section ist die Abteilung 7 eine perfekte Unterstützung für dies herausragende Projekt.
 
-Die **Sopranistin Silvia Fazlija** ist als Jazz- und Musical-Sängerin eine hervorragende Solistin für die verschiedenen Facetten des Sacred Concerts. Sie steht regelmäßig mit unterschiedlichen Formationen auf der Bühne des Jazzclubs Karlsruhe, im Sandkorn Theater Karlsruhe und auch bei überregionalen Jazzclubs oder Theaterbühnen.
+Die **Sopranistin Silvie Fazlija** ist als Jazz- und Musical-Sängerin eine hervorragende Solistin für die verschiedenen Facetten des Sacred Concerts. Sie steht regelmäßig mit unterschiedlichen Formationen auf der Bühne des Jazzclubs Karlsruhe, im Sandkorn Theater Karlsruhe und auch bei überregionalen Jazzclubs oder Theaterbühnen.
 
 ## Termine
 

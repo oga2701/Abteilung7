@@ -16,7 +16,7 @@ Es ist das größte Event seiner Art in Baden-Württemberg, das Jazz- und Swing-
 **Sonntag, 28. Februar 2027:** Duke Ellingtons Sacred Concert \
 **Auftritt Abteilung 7: 11:00–12:00 Uhr**
 
-- Jazzchor Ettlingen featuring Sylvie Fazlija
+- Jazzchor Ettlingen featuring Silvie Fazlija
 - Bigband Abteilung 7 unter Leitung von Stefan Kemper
 
 **Sonntag:** Verschiedene Bigbands präsentieren sich.\
@@ -38,4 +38,4 @@ Freuen Sie sich auf ein unvergessliches Wochenende voller Swing und Jazz – ein
 
 ## Weitere Informationen
 
-[Musikverein Etzenrot - Bigband Summit 2027](https://www.musikverein-etzenrot.de/bigband-summit-2027/)
+{{< new-tab-link href="https://www.musikverein-etzenrot.de/bigband-summit-2027/" >}}Musikverein Etzenrot - Bigband Summit 2027{{< /new-tab-link >}}
