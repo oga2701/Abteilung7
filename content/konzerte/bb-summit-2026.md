@@ -1,9 +1,9 @@
 ---
 date: 2026-04-09T10:58:08-04:00
-description: "Bigband Summit Waldbornn 2026"
+description: "Bigband Summit Waldbronn 2026"
 featured_image: "/images/bigband_summit_2026.jpg"
 tags: []
-title: "Bigband Summit Waldbornn 2026"
+title: "Bigband Summit Waldbronn 2026"
 weight: 0
 ---
 
@@ -36,6 +36,6 @@ Die Verpflegung wird von der renommierten Gastronomie Schwitzer´s übernommen, 
 
 Freuen Sie sich auf ein unvergessliches Wochenende voller Swing und Jazz – ein Muss für Musikliebhaber!
 
-## Weiter Informationen
+## Weitere Informationen
 
-[Musikverein Etzenrot - Bigband Summit 2026](www.musikverein-etzenrot.de/bigband-summit-2026/)
+[Musikverein Etzenrot - Bigband Summit 2026](https://www.musikverein-etzenrot.de/bigband-summit-2026/)

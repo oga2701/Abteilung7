@@ -1,5 +1,5 @@
 baseURL = 'https://bigband-abteilung7.de/'
-languageCode = 'de-DE'
+locale = 'de-DE'
 title = 'Bigband Abteilung 7'
 theme = 'ananke'
 
@@ -7,7 +7,7 @@ defaultContentLanguage = "de"
 sectionPagesMenu = "main"
 
 [pagination]
-pagerSize = 3 # this is set low for demonstrating with dummy content. Set to a higher number
+pagerSize = 10
 
 [sitemap]
 changefreq = "monthly"

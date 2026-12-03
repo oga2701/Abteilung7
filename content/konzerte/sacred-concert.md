@@ -23,7 +23,7 @@ Die **Sopranistin Silvia Fazlija** ist als Jazz- und Musical-Sängerin eine herv
 
 ## Termine
 
-Das erste Konzert wird im Rahmen des Bigband Summit in Waldbronn am **Sonntag den 28.02.2027 um 11:00 Uhr** stattfinden.
+Das erste Konzert findet im Rahmen des Bigband Summit in Waldbronn am **Sonntag, 28.02.2027, von 11:00 bis 12:00 Uhr** statt.
 Am **10.04.2027** wird die zweite Aufführung in der **Jahnhalle Gaggenau** stattfinden. Weiter Informationen folgen.
 Vorerst das letzte Konzert wird am **28.04.2027 in der Stadtkirche Karlsruhe** stattfinden.
 

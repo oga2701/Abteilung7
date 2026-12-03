@@ -1,9 +1,9 @@
 ---
 date: 2026-10-20T10:58:08-04:00
-description: "Bigband Summit Waldbornn 2027"
+description: "Bigband Summit Waldbronn 2027"
 featured_image: "/images/bigband_summit_2027.jpg"
 tags: []
-title: "Bigband Summit Waldbornn 2027"
+title: "Bigband Summit Waldbronn 2027"
 weight: 0
 ---
 
@@ -11,16 +11,16 @@ Zum 5. Mal lädt der Musikverein Etzenrot zum Bigband Summit ins Kurhaus Waldbro
 Dieses Festival bietet zwei Tage voller hochkarätiger Bigband-Musik mit insgesamt 8 Bands und einem Jazzchor.
 Es ist das größte Event seiner Art in Baden-Württemberg, das Jazz- und Swing-Liebhaber begeistert.
 
-## Highlight
+## Höhepunkt
 
-**Sonntag:** Duke Ellingtons Sacred Concert \
-**Beginn um 11:00 Uhr**
+**Sonntag, 28. Februar 2027:** Duke Ellingtons Sacred Concert \
+**Auftritt Abteilung 7: 11:00–12:00 Uhr**
 
 - Jazzchor Ettlingen featuring Sylvie Fazlija
 - Bigband Abteilung 7 unter Leitung von Stefan Kemper
 
 **Sonntag:** Verschiedene Bigbands präsentieren sich.\
-**Einlass ab 11:00 Uhr**
+**Einlass ab 10:00 Uhr | Festivalprogramm von 11:00 bis 20:00 Uhr**
 
 Freuen Sie sich auf:
 
@@ -36,6 +36,6 @@ Die Verpflegung wird von der renommierten Gastronomie Schwitzer´s übernommen, 
 
 Freuen Sie sich auf ein unvergessliches Wochenende voller Swing und Jazz – ein Muss für Musikliebhaber!
 
-## Weiter Informationen
+## Weitere Informationen
 
 [Musikverein Etzenrot - Bigband Summit 2027](https://www.musikverein-etzenrot.de/bigband-summit-2027/)
